@@ -1,0 +1,14 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Compartir pantalla</title><link rel="stylesheet" href="../public/app.css"></head>
+<body><main><h1>RemoteControl Global</h1><section>
+<h2>Solicitud de asistencia remota</h2>
+<p>Al continuar, podrás compartir tu pantalla con la persona que tiene el código de esta sala. No se comparte nada hasta que pulses el botón y elijas una pantalla en el selector del sistema.</p>
+<div class="row"><label for="server">Servidor:</label><input id="server" value="https://TU-SERVICIO.onrender.com" style="flex:1"></div>
+<div class="row"><label for="room">Código de sala:</label><input id="room" maxlength="8" placeholder="8 CARACTERES"></div>
+<div class="row"><button id="accept">Aceptar y continuar</button><button id="reject" class="red">Rechazar</button></div>
+<div id="sharebox" class="hidden">
+<p class="good">Has aceptado la solicitud. Aún debes elegir explícitamente qué compartir.</p>
+<button id="start">Elegir pantalla y compartir</button><button id="stop" class="red" disabled>Detener y desconectar</button>
+</div>
+<div id="status" class="status">No conectado.</div>
+</section><p class="muted">Puedes detener la transmisión en cualquier momento. Esta app solo comparte video; no permite control de mouse/teclado ni acceso a archivos.</p></main>
+<script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script><script src="./share.js"></script></body></html>

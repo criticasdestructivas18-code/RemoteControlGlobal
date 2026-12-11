@@ -1,0 +1,7 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RemoteControl Global</title><link rel="stylesheet" href="/app.css"></head>
+<body><main><h1>RemoteControl Global</h1><p>Panel de asistencia: visualización de pantalla con consentimiento.</p>
+<section><h2>Conectar como asistente</h2><p>Introduce el código que la otra persona ve en su aplicación. La persona debe aceptar la solicitud y elegir qué pantalla compartir.</p>
+<div class="row"><input id="room" maxlength="8" placeholder="CÓDIGO DE 8 CARACTERES"><button id="connect">Conectar</button><button id="disconnect" class="red" disabled>Desconectar</button></div>
+<div id="status" class="status">Desconectado.</div><video id="screen" autoplay playsinline></video></section>
+<p class="muted">Esta aplicación solo recibe video de pantalla. No controla mouse/teclado, no explora archivos y no activa cámara ni micrófono.</p></main>
+<script src="/socket.io/socket.io.js"></script><script src="/viewer.js"></script></body></html>
